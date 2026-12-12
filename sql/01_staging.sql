@@ -15,4 +15,4 @@ CREATE TABLE staging.precos (
     valor_formatado text,
     mes_referencia text,
     ano_referencia text
-);
+); 
