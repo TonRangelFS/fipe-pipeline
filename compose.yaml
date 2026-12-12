@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: fipe
+      POSTGRES_DB: fipe
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - dados_postgres:/var/lib/postgresql
+volumes:
+  dados_postgres:
